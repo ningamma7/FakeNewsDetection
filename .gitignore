@@ -17,3 +17,9 @@ __pycache__/
 !/data/processed/.gitkeep
 !/backend/models/.gitkeep
 !/outputs/research/.gitkeep
+.env.example
+HANDOVER_STATUS.md
+prepare_research_data.ps1
+run_backend.ps1
+run_frontend.ps1
+setup_windows.ps1
